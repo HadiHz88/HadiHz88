@@ -16,7 +16,7 @@
 ## 🚀 About Me
 
 <!-- ABOUT:START -->
-**Passionate full-stack developer** with ~2 years of experience in building *dynamic web applications*. Skilled in **JavaScript**, **TypeScript**, **React**, **Node.js**, and *database management*. Committed to writing **clean, efficient code** and continuously learning *new technologies*.
+**Passionate full-stack software engineer** with ~2 years of experience in building *dynamic web applications*. Skilled in **JavaScript**, **TypeScript**, **React**, **NestJS**, **Node.js**, and *database management*. Committed to writing **clean, efficient code** and continuously learning *new technologies*.
 <!-- ABOUT:END -->
 
 ## 📫 Connect with Me
@@ -81,7 +81,7 @@ const hadi = {
 
 <!-- STATS:START -->
 <p align="center">
-<a href="https://github.com/HadiHz88?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/stats/stats-dark.svg"><img alt="GitHub stats — 7,511 contributions in the last year, 21 stars, 17 public repositories" src="assets/generated/stats/stats-light.svg" width="100%"></picture></a>
+<a href="https://github.com/HadiHz88?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/stats/stats-dark.svg"><img alt="GitHub stats — 7,545 contributions in the last year, 43 stars, 18 public repositories" src="assets/generated/stats/stats-light.svg" width="100%"></picture></a>
 </p>
 <!-- STATS:END -->
 
