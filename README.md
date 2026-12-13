@@ -39,7 +39,8 @@ Feel free to check out my [website](https://www.hadihz.me) to get the full exper
 ## 👨‍💻 What am I up to?
 
 <!-- EXPERIENCE:START -->
-- 💼 **Junior Software Engineer** @ **Poyesis** · <sub>Full-time · since Jun 2026 · Beirut, Lebanon</sub>
+- 💼 **Software Engineer** @ [**Poyesis**](https://poyesis.fr) · <sub>Full-time · since Jun 2026 · Beirut, Lebanon</sub>
+  <br><sub>Full-stack work across several client products: Apamea, a wealth-tracking platform built with React, NestJS and PostgreSQL; continued development of Rowad on Astro and Strapi; and client websites and a backend-for-frontend.</sub>
 <!-- EXPERIENCE:END -->
 
 ```typescript
@@ -81,7 +82,7 @@ const hadi = {
 
 <!-- STATS:START -->
 <p align="center">
-<a href="https://github.com/HadiHz88?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/stats/stats-dark.svg"><img alt="GitHub stats — 7,595 contributions in the last year, 43 stars, 17 public repositories" src="assets/generated/stats/stats-light.svg" width="100%"></picture></a>
+<a href="https://github.com/HadiHz88?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/stats/stats-dark.svg"><img alt="GitHub stats — 7,627 contributions in the last year, 43 stars, 17 public repositories" src="assets/generated/stats/stats-light.svg" width="100%"></picture></a>
 </p>
 <!-- STATS:END -->
 
